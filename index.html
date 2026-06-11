@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3eef5" />
+  <title>Шер & Бермет — Үйлөнүү тоюна чакыруу</title>
+  <meta name="description" content="Шер жана Бермет сиздерди үйлөнүү тоюна чакырат — 1-август, 2026-жыл, Luna Garden, Бишкек." />
+
+  <!-- Fonts with full Cyrillic (Kyrgyz) support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Marck+Script&family=Forum&family=Jost:wght@300;400;500&family=PT+Serif:ital@0;1&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Desktop / rotate notice ===== -->
+  <div class="device-gate">
+    <div class="device-gate__inner">
+      <div class="device-gate__ring"></div>
+      <p class="device-gate__title">Шер &amp; Бермет</p>
+      <p class="device-gate__text">Бул чакыруу барагы телефондон, тик абалда ачылат.<br/>Сураныч, смартфонуңуздан ачыңыз 🤍</p>
+    </div>
+  </div>
+
+  <!-- ===== Floating petals canvas ===== -->
+  <canvas id="petals"></canvas>
+
+  <!-- ===== COVER / "press to open" ===== -->
+  <section id="cover" class="cover">
+    <div class="cover__bg"></div>
+    <div class="cover__vignette"></div>
+    <div class="cover__content">
+      <p class="cover__eyebrow">Үйлөнүү тоюна чакыруу</p>
+      <div class="cover__monogram">
+        <span class="cover__letter">Ш</span>
+        <span class="cover__amp">&amp;</span>
+        <span class="cover__letter">Б</span>
+      </div>
+      <h1 class="cover__names">Шер <span>&amp;</span> Бермет</h1>
+      <p class="cover__date">01 · 08 · 2026</p>
+
+      <button id="openBtn" class="open-btn" aria-label="Чакырууну ачуу">
+        <span class="open-btn__seal">
+          <span class="open-btn__seal-inner">Ш·Б</span>
+        </span>
+        <span class="open-btn__label">Ачуу үчүн басыңыз</span>
+      </button>
+    </div>
+    <div class="cover__scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== MAIN INVITATION (revealed after open) ===== -->
+  <main id="invite" class="invite" aria-hidden="true">
+
+    <!-- HERO -->
+    <section class="hero reveal">
+      <div class="hero__photo">
+        <img src="images/couple-1.jpeg" alt="Шер жана Бермет" />
+        <div class="hero__photo-overlay"></div>
+      </div>
+      <div class="hero__caption">
+        <p class="script">Биз үйлөнөбүз</p>
+        <h2 class="hero__names">Шер <em>&amp;</em> Бермет</h2>
+        <div class="divider"><span></span>✦<span></span></div>
+        <p class="hero__sub">1-август, 2026-жыл · Бишкек</p>
+      </div>
+    </section>
+
+    <!-- GREETING -->
+    <section class="block greeting reveal">
+      <p class="script accent">Кадырлуу коноктор!</p>
+      <p class="greeting__text">
+        Биздин өмүрүбүздөгү эң кымбат жана бактылуу күндү —
+        үй-бүлө курган тоюбузду — Сиздер менен бирге
+        белгилөөнү каалайбыз.
+      </p>
+      <p class="greeting__text">
+        Ушул кубанычка толгон күнү биз менен бирге болууга
+        чакырабыз. Сиздин катышууңуз биз үчүн чоң сыймык
+        жана кымбат белек болот.
+      </p>
+      <div class="divider"><span></span>✦<span></span></div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="block countdown-block reveal">
+      <p class="block__eyebrow">Тойго чейин калды</p>
+      <div id="countdown" class="countdown">
+        <div class="countdown__item"><span class="countdown__num" data-days>00</span><span class="countdown__label">күн</span></div>
+        <div class="countdown__item"><span class="countdown__num" data-hours>00</span><span class="countdown__label">саат</span></div>
+        <div class="countdown__item"><span class="countdown__num" data-mins>00</span><span class="countdown__label">мүнөт</span></div>
+        <div class="countdown__item"><span class="countdown__num" data-secs>00</span><span class="countdown__label">секунд</span></div>
+      </div>
+    </section>
+
+    <!-- PHOTO ACCENT -->
+    <section class="block photo-accent reveal">
+      <div class="photo-accent__frame">
+        <img src="images/couple-2.jpeg" alt="Шер жана Бермет" />
+      </div>
+    </section>
+
+    <!-- PROGRAM / TIMELINE -->
+    <section class="block program reveal">
+      <p class="block__eyebrow">Тойдун программасы</p>
+      <h3 class="block__title">Күндүн тартиби</h3>
+
+      <ul class="timeline">
+        <li class="timeline__item reveal">
+          <span class="timeline__time">17:00</span>
+          <span class="timeline__dot"></span>
+          <div class="timeline__body">
+            <p class="timeline__name">Тосуп алуу · Welcome drink</p>
+            <p class="timeline__note">Алкоголсуз суусундуктар</p>
+          </div>
+          <span class="timeline__icon">🥂</span>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__time">17:30</span>
+          <span class="timeline__dot"></span>
+          <div class="timeline__body">
+            <p class="timeline__name">Шакек алмашуу аземи</p>
+            <p class="timeline__note">Никенин салтанаттуу учуру</p>
+          </div>
+          <span class="timeline__icon">💍</span>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__time">18:00</span>
+          <span class="timeline__dot"></span>
+          <div class="timeline__body">
+            <p class="timeline__name">Той башталат</p>
+            <p class="timeline__note">Салтанаттуу кеч</p>
+          </div>
+          <span class="timeline__icon">✨</span>
+        </li>
+      </ul>
+
+      <div class="program__note">
+        <p>Сураныч, <strong>кечикпөөңүздү</strong> өтүнөбүз 🤍</p>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="block location reveal">
+      <p class="block__eyebrow">Той өтө турган жер</p>
+      <h3 class="block__title script">Luna Garden</h3>
+      <p class="location__addr">Кой-Таш айылы<br/>Бишкек шаары</p>
+      <div class="location__pin">
+        <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+        </svg>
+      </div>
+      <a class="map-btn" href="https://2gis.kg/bishkek/geo/70000001113003711/74.672203,42.688447" target="_blank" rel="noopener">
+        2GIS картасынан кароо
+      </a>
+    </section>
+
+    <!-- DRESS CODE -->
+    <section class="block dresscode reveal">
+      <p class="block__eyebrow">Кийим эреже</p>
+      <h3 class="block__title">Dress code</h3>
+      <p class="dresscode__text">
+        Майрамдын назик жана үндөшкөн көркүн сактоо үчүн,
+        төмөнкү түстөрдөгү кийимде келүүңүздү өтүнөбүз:
+      </p>
+      <div class="swatches">
+        <div class="swatch">
+          <span class="swatch__chip" style="--c:#c8b8e0"></span>
+          <span class="swatch__name">Лаванда</span>
+        </div>
+        <div class="swatch">
+          <span class="swatch__chip" style="--c:#e4d3b6"></span>
+          <span class="swatch__name">Шампан</span>
+        </div>
+        <div class="swatch">
+          <span class="swatch__chip" style="--c:#b9bac2"></span>
+          <span class="swatch__name">Күмүш-боз</span>
+        </div>
+        <div class="swatch">
+          <span class="swatch__chip" style="--c:#f6f1e8"></span>
+          <span class="swatch__name">Ак (ivory)</span>
+        </div>
+      </div>
+      <p class="dresscode__note">Колдоого алганыңыз үчүн чоң рахмат 🤍</p>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="block closing reveal">
+      <div class="divider"><span></span>✦<span></span></div>
+      <p class="script closing__line">Сиздерди күтөбүз!</p>
+      <h2 class="closing__names">Шер <em>&amp;</em> Бермет</h2>
+      <p class="closing__date">01.08.2026</p>
+      <div class="closing__heart">🤍</div>
+    </section>
+
+    <footer class="foot">
+      <p>Махабат менен · Шер &amp; Бермет · 2026</p>
+    </footer>
+  </main>
+
+  <!-- ===== Music toggle ===== -->
+  <button id="musicBtn" class="music-btn" aria-label="Музыканы күйгүзүү/өчүрүү" hidden>
+    <span class="music-btn__bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
