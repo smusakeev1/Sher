@@ -7,14 +7,78 @@
   <title>Шер & Бермет — Үйлөнүү тоюна чакыруу</title>
   <meta name="description" content="Шер жана Бермет сиздерди үйлөнүү тоюна чакырат — 1-август, 2026-жыл, Luna Garden, Бишкек." />
 
-  <!-- Fonts with full Cyrillic (Kyrgyz) support -->
+  <!-- Elegant, old-money type — all with full Cyrillic (Kyrgyz ң ө ү) support -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Marck+Script&family=Forum&family=Jost:wght@300;400;500&family=PT+Serif:ital@0;1&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Forum&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- ===== Reusable SVG ornaments ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- botanical sprig -->
+      <symbol id="sprig" viewBox="0 0 120 60">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          <path d="M10 50 C40 48 80 40 110 12"/>
+          <path d="M30 46 C28 36 33 30 42 28 C40 38 36 44 30 46Z" fill="currentColor" stroke="none" opacity=".8"/>
+          <path d="M50 40 C49 30 55 24 64 23 C61 33 57 38 50 40Z" fill="currentColor" stroke="none" opacity=".7"/>
+          <path d="M72 31 C72 22 78 16 87 16 C84 26 79 30 72 31Z" fill="currentColor" stroke="none" opacity=".65"/>
+          <path d="M40 50 C42 42 48 38 56 39 C53 47 47 50 40 50Z" fill="currentColor" stroke="none" opacity=".6"/>
+          <circle cx="110" cy="12" r="2.4" fill="currentColor"/>
+        </g>
+      </symbol>
+      <!-- divider flourish -->
+      <symbol id="flourish" viewBox="0 0 240 24">
+        <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+          <path d="M10 12 H96"/>
+          <path d="M96 12 C108 12 108 4 118 4 M96 12 C108 12 108 20 118 20"/>
+          <path d="M230 12 H144"/>
+          <path d="M144 12 C132 12 132 4 122 4 M144 12 C132 12 132 20 122 20"/>
+          <path d="M120 4 L126 12 L120 20 L114 12 Z" fill="currentColor" stroke="none"/>
+          <circle cx="120" cy="12" r="1.6" fill="#fff"/>
+        </g>
+      </symbol>
+      <!-- laurel half -->
+      <symbol id="laurel" viewBox="0 0 60 120">
+        <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+          <path d="M48 112 C20 92 16 50 40 10"/>
+          <path d="M40 96 C28 92 24 84 26 74 C36 78 42 86 40 96Z" fill="currentColor" stroke="none" opacity=".8"/>
+          <path d="M38 76 C26 72 22 64 24 54 C34 58 40 66 38 76Z" fill="currentColor" stroke="none" opacity=".75"/>
+          <path d="M38 56 C27 52 24 44 27 35 C36 39 41 47 38 56Z" fill="currentColor" stroke="none" opacity=".7"/>
+          <path d="M41 36 C31 31 29 23 33 15 C41 20 44 28 41 36Z" fill="currentColor" stroke="none" opacity=".65"/>
+        </g>
+      </symbol>
+      <!-- wreath emblem (for wax seal) -->
+      <symbol id="wreath" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <path d="M32 58 C17 52 11 36 19 18"/>
+          <path d="M32 58 C47 52 53 36 45 18"/>
+          <g fill="currentColor" stroke="none">
+            <path d="M24 50 C18 49 15 44 16 38 C22 40 26 44 24 50Z"/>
+            <path d="M21 40 C15 39 13 33 15 27 C21 30 24 35 21 40Z"/>
+            <path d="M21 30 C16 28 15 22 18 17 C23 21 25 26 21 30Z"/>
+            <path d="M40 50 C46 49 49 44 48 38 C42 40 38 44 40 50Z"/>
+            <path d="M43 40 C49 39 51 33 49 27 C43 30 40 35 43 40Z"/>
+            <path d="M43 30 C48 28 49 22 46 17 C41 21 39 26 43 30Z"/>
+          </g>
+          <circle cx="32" cy="20" r="3" fill="currentColor"/>
+          <path d="M32 23 V34" stroke-width="1.2"/>
+        </g>
+      </symbol>
+      <!-- corner flourish -->
+      <symbol id="corner" viewBox="0 0 80 80">
+        <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+          <path d="M6 6 V40 M6 6 H40"/>
+          <path d="M14 14 C30 14 40 24 40 40 M14 14 C14 30 24 40 40 40"/>
+          <path d="M40 40 C50 30 50 20 44 14 C56 16 60 28 52 40 C46 48 40 44 40 40Z" fill="currentColor" stroke="none" opacity=".55"/>
+          <circle cx="6" cy="6" r="2" fill="currentColor"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
 
   <!-- ===== Desktop / rotate notice ===== -->
   <div class="device-gate">
@@ -28,33 +92,60 @@
   <!-- ===== Floating petals canvas ===== -->
   <canvas id="petals"></canvas>
 
-  <!-- ===== COVER / "press to open" ===== -->
-  <section id="cover" class="cover">
-    <div class="cover__bg"></div>
-    <div class="cover__vignette"></div>
-    <div class="cover__content">
-      <p class="cover__eyebrow">Үйлөнүү тоюна чакыруу</p>
-      <div class="cover__monogram">
-        <span class="cover__letter">Ш</span>
-        <span class="cover__amp">&amp;</span>
-        <span class="cover__letter">Б</span>
-      </div>
-      <h1 class="cover__names">Шер <span>&amp;</span> Бермет</h1>
-      <p class="cover__date">01 · 08 · 2026</p>
-
-      <button id="openBtn" class="open-btn" aria-label="Чакырууну ачуу">
-        <span class="open-btn__seal">
-          <span class="open-btn__seal-inner">Ш·Б</span>
-        </span>
-        <span class="open-btn__label">Ачуу үчүн басыңыз</span>
-      </button>
+  <!-- ===== ENVELOPE / sealed invitation ===== -->
+  <section id="envelope" class="envelope" role="button" tabindex="0" aria-label="Чакырууну ачуу">
+    <div class="envelope__paper"></div>
+    <div class="frame">
+      <svg class="frame__corner frame__corner--tl"><use href="#corner"/></svg>
+      <svg class="frame__corner frame__corner--tr"><use href="#corner"/></svg>
+      <svg class="frame__corner frame__corner--bl"><use href="#corner"/></svg>
+      <svg class="frame__corner frame__corner--br"><use href="#corner"/></svg>
     </div>
-    <div class="cover__scroll-hint">
-      <span></span>
+
+    <!-- decorative envelope flap (lifts on open) -->
+    <div class="flap" aria-hidden="true">
+      <svg class="flap__sprig"><use href="#sprig"/></svg>
+    </div>
+
+    <!-- letter content -->
+    <div class="letter">
+      <p class="letter__eyebrow">Урмат менен чакырабыз</p>
+
+      <svg class="orn orn--sm"><use href="#flourish"/></svg>
+
+      <p class="letter__kicker">Үйлөнүү тоюна чакыруу</p>
+      <h1 class="letter__names">Шер<span class="amp">&amp;</span>Бермет</h1>
+
+      <div class="letter__date">
+        <span class="letter__date-day">01</span>
+        <span class="letter__date-mid">
+          <span class="letter__date-month">АВГУСТ</span>
+          <span class="letter__date-dow">Ишемби</span>
+        </span>
+        <span class="letter__date-year">2026</span>
+      </div>
+      <p class="letter__roman">· MMXXVI ·</p>
+
+      <svg class="orn"><use href="#flourish"/></svg>
+
+      <!-- wax seal -->
+      <span class="seal" id="sealBtn">
+        <span class="seal__ribbon seal__ribbon--l"></span>
+        <span class="seal__ribbon seal__ribbon--r"></span>
+        <span class="seal__wax">
+          <svg class="seal__art" viewBox="0 0 64 64" aria-hidden="true">
+            <use href="#wreath"/>
+          </svg>
+          <span class="seal__crack"></span>
+        </span>
+      </span>
+
+      <p class="letter__prompt">Ачуу үчүн басыңыз</p>
+      <span class="chev" aria-hidden="true"></span>
     </div>
   </section>
 
-  <!-- ===== MAIN INVITATION (revealed after open) ===== -->
+  <!-- ===== MAIN INVITATION ===== -->
   <main id="invite" class="invite" aria-hidden="true">
 
     <!-- HERO -->
@@ -64,32 +155,42 @@
         <div class="hero__photo-overlay"></div>
       </div>
       <div class="hero__caption">
-        <p class="script">Биз үйлөнөбүз</p>
+        <p class="hero__pre">Биз үйлөнөбүз</p>
         <h2 class="hero__names">Шер <em>&amp;</em> Бермет</h2>
-        <div class="divider"><span></span>✦<span></span></div>
-        <p class="hero__sub">1-август, 2026-жыл · Бишкек</p>
+        <div class="rule"><svg class="orn orn--light"><use href="#flourish"/></svg></div>
+        <p class="hero__sub">1-август, 2026 · Бишкек</p>
       </div>
     </section>
 
     <!-- GREETING -->
     <section class="block greeting reveal">
-      <p class="script accent">Кадырлуу коноктор!</p>
+      <svg class="orn"><use href="#sprig"/></svg>
+      <p class="block__eyebrow">Кадырлуу коноктор</p>
+      <p class="greeting__lead"><span class="dropcap">М</span>ахабат менен башталган жолубуз эми бир бүтүн өмүргө айланганы турат.</p>
       <p class="greeting__text">
-        Биздин өмүрүбүздөгү эң кымбат жана бактылуу күндү —
-        үй-бүлө курган тоюбузду — Сиздер менен бирге
-        белгилөөнү каалайбыз.
+        Ушул ыйык күнү — үй-бүлө болуп түптөлгөн тоюбузда —
+        Сиздер биз менен бирге болууңузду чын жүрөктөн каалайбыз.
       </p>
       <p class="greeting__text">
-        Ушул кубанычка толгон күнү биз менен бирге болууга
-        чакырабыз. Сиздин катышууңуз биз үчүн чоң сыймык
-        жана кымбат белек болот.
+        Сиздин ысык ниетиңиз жана ак батаңыз биз үчүн эң кымбат белек.
+        Бул кубанычты чогуу бөлүшсөк, бактыбыз ого бетер арбыйт.
       </p>
-      <div class="divider"><span></span>✦<span></span></div>
+      <div class="rule"><svg class="orn"><use href="#flourish"/></svg></div>
     </section>
 
-    <!-- COUNTDOWN -->
-    <section class="block countdown-block reveal">
-      <p class="block__eyebrow">Тойго чейин калды</p>
+    <!-- DATE + COUNTDOWN -->
+    <section class="block date-block reveal">
+      <p class="block__eyebrow">Той күнү</p>
+      <div class="bigdate">
+        <span class="bigdate__d">1</span>
+        <div class="bigdate__col">
+          <span class="bigdate__m">август</span>
+          <span class="bigdate__y">2026</span>
+        </div>
+      </div>
+      <p class="bigdate__sub">Ишемби · кечки 17:00</p>
+
+      <p class="block__eyebrow countdown__title">Тойго чейин калды</p>
       <div id="countdown" class="countdown">
         <div class="countdown__item"><span class="countdown__num" data-days>00</span><span class="countdown__label">күн</span></div>
         <div class="countdown__item"><span class="countdown__num" data-hours>00</span><span class="countdown__label">саат</span></div>
@@ -107,66 +208,65 @@
 
     <!-- PROGRAM / TIMELINE -->
     <section class="block program reveal">
-      <p class="block__eyebrow">Тойдун программасы</p>
+      <svg class="orn"><use href="#sprig"/></svg>
+      <p class="block__eyebrow">Кеченин жүрүшү</p>
       <h3 class="block__title">Күндүн тартиби</h3>
 
       <ul class="timeline">
         <li class="timeline__item reveal">
-          <span class="timeline__time">17:00</span>
+          <span class="timeline__time">17<sup>00</sup></span>
           <span class="timeline__dot"></span>
           <div class="timeline__body">
-            <p class="timeline__name">Тосуп алуу · Welcome drink</p>
+            <p class="timeline__name">Тосуп алуу <em>· Welcome drink</em></p>
             <p class="timeline__note">Алкоголсуз суусундуктар</p>
           </div>
-          <span class="timeline__icon">🥂</span>
         </li>
         <li class="timeline__item reveal">
-          <span class="timeline__time">17:30</span>
+          <span class="timeline__time">17<sup>30</sup></span>
           <span class="timeline__dot"></span>
           <div class="timeline__body">
             <p class="timeline__name">Шакек алмашуу аземи</p>
             <p class="timeline__note">Никенин салтанаттуу учуру</p>
           </div>
-          <span class="timeline__icon">💍</span>
         </li>
         <li class="timeline__item reveal">
-          <span class="timeline__time">18:00</span>
+          <span class="timeline__time">18<sup>00</sup></span>
           <span class="timeline__dot"></span>
           <div class="timeline__body">
             <p class="timeline__name">Той башталат</p>
             <p class="timeline__note">Салтанаттуу кеч</p>
           </div>
-          <span class="timeline__icon">✨</span>
         </li>
       </ul>
 
       <div class="program__note">
-        <p>Сураныч, <strong>кечикпөөңүздү</strong> өтүнөбүз 🤍</p>
+        <p>Сураныч, <strong>кечикпей</strong> келүүңүздү өтүнөбүз 🤍</p>
       </div>
     </section>
 
     <!-- LOCATION -->
     <section class="block location reveal">
-      <p class="block__eyebrow">Той өтө турган жер</p>
-      <h3 class="block__title script">Luna Garden</h3>
+      <p class="block__eyebrow">Дарек</p>
+      <h3 class="block__title latin">Luna Garden</h3>
       <p class="location__addr">Кой-Таш айылы<br/>Бишкек шаары</p>
       <div class="location__pin">
-        <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true">
           <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
         </svg>
       </div>
       <a class="map-btn" href="https://2gis.kg/bishkek/geo/70000001113003711/74.672203,42.688447" target="_blank" rel="noopener">
-        2GIS картасынан кароо
+        2GIS картадан кароо
       </a>
     </section>
 
     <!-- DRESS CODE -->
     <section class="block dresscode reveal">
+      <svg class="orn"><use href="#sprig"/></svg>
       <p class="block__eyebrow">Кийим эреже</p>
-      <h3 class="block__title">Dress code</h3>
+      <h3 class="block__title latin">Dress code</h3>
       <p class="dresscode__text">
-        Майрамдын назик жана үндөшкөн көркүн сактоо үчүн,
-        төмөнкү түстөрдөгү кийимде келүүңүздү өтүнөбүз:
+        Кечтин назик, үндөшкөн көркүн чогуу сактайлы.
+        Төмөнкү жумшак түстөрдөгү кийимде келүүңүздү өтүнөбүз:
       </p>
       <div class="swatches">
         <div class="swatch">
@@ -183,30 +283,34 @@
         </div>
         <div class="swatch">
           <span class="swatch__chip" style="--c:#f6f1e8"></span>
-          <span class="swatch__name">Ак (ivory)</span>
+          <span class="swatch__name">Ак · ivory</span>
         </div>
       </div>
-      <p class="dresscode__note">Колдоого алганыңыз үчүн чоң рахмат 🤍</p>
+      <p class="dresscode__note">Колдооңуз үчүн чоң рахмат 🤍</p>
     </section>
 
     <!-- CLOSING -->
     <section class="block closing reveal">
-      <div class="divider"><span></span>✦<span></span></div>
-      <p class="script closing__line">Сиздерди күтөбүз!</p>
+      <div class="closing__crest">
+        <svg class="closing__laurel closing__laurel--l"><use href="#laurel"/></svg>
+        <span class="closing__mono">Ш&nbsp;·&nbsp;Б</span>
+        <svg class="closing__laurel closing__laurel--r"><use href="#laurel"/></svg>
+      </div>
+      <p class="closing__line">Сиздерди күтөбүз!</p>
       <h2 class="closing__names">Шер <em>&amp;</em> Бермет</h2>
-      <p class="closing__date">01.08.2026</p>
-      <div class="closing__heart">🤍</div>
+      <p class="closing__date">01 · 08 · 2026</p>
     </section>
 
     <footer class="foot">
-      <p>Махабат менен · Шер &amp; Бермет · 2026</p>
+      <p>Махабат менен · Шер &amp; Бермет · MMXXVI</p>
     </footer>
   </main>
 
-  <!-- ===== Music toggle ===== -->
-  <button id="musicBtn" class="music-btn" aria-label="Музыканы күйгүзүү/өчүрүү" hidden>
+  <!-- ===== Music ===== -->
+  <button id="musicBtn" class="music-btn" aria-label="Музыка" hidden>
     <span class="music-btn__bars"><i></i><i></i><i></i><i></i></span>
   </button>
+  <div id="ytwrap" aria-hidden="true"><div id="ytplayer"></div></div>
 
   <script src="script.js"></script>
 </body>
